@@ -177,5 +177,7 @@ This pattern reduces execution time by roughly 100x compared to `ws.Cells(i, j).
 ---
 
 ## Author
-
+### Proposé par Saer Ndao data Analyste dans le cadre de mes projets de protfolio
+### emai: saerndao469@gmail.com
+### Linkedin: https://www.linkedin.com/in/saer-ndao/
 Built as a data analytics portfolio project. Dataset credit: Vivek468 on Kaggle.
